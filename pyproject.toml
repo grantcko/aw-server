@@ -10,7 +10,7 @@ include = ["aw_server/static/*"]
 aw-server = "aw_server:main"
 
 [tool.poetry.dependencies]
-python = "^3.9"
+python = "^3.10"
 aw-core = { git = "https://github.com/ActivityWatch/aw-core.git", rev = "4496e2eec94af4ccf04b13be38d76d8eaaa49725" }
 aw-client = "^0.5.8"
 flask = "^3.1.3"
@@ -21,14 +21,14 @@ werkzeug = ">=3.1.9,<4.0.0"
 
 [tool.poetry.group.dev.dependencies]
 mypy = "*"
-pytest = ">=7.3,<9.0"
+pytest = ">=9.0.3,<10"
 pytest-flask = "*"
 pytest-benchmark = "*"
 pytest-cov = "*"
 types-Werkzeug = "*"
 types-setuptools = "*"
 types-Flask = "*"
-black = ">=23.3,<25.0"
+black = ">=26.10.1,<27"
 
 [tool.pytest.ini_options]
 minversion = "6.0"
@@ -37,7 +37,7 @@ python_files = ["*.py",]
 
 [tool.ruff]
 # Match the minimum supported Python (tool.poetry.dependencies.python).
-target-version = "py39"
+target-version = "py310"
 
 [tool.ruff.lint]
 # Preserve the existing baseline across changes to Ruff's default rule set.
