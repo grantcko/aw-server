@@ -48,7 +48,7 @@ format:
 bump-version:
 	@# make sure to pull tags in parent repo before running this
 	poetry run python -m aw_server.__about__
-	VERSION=$$(grep -oP '__version__ = "v\K[^"]+' aw_server/__about__.py | head -n1); echo $$VERSION; poetry version $$VERSION
+	poetry version "$$(python -c 'from aw_server.__about__ import __version__; print(__version__.removeprefix("v"))')"
 
 clean:
 	rm -rf build dist
